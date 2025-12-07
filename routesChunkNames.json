@@ -1,0 +1,293 @@
+{
+  "/Humanoid-AI-Textbook/blog-601": {
+    "__comp": "a6aa9e1f",
+    "__context": {
+      "plugin": "36994c47"
+    },
+    "sidebar": "814f3328",
+    "items": [
+      {
+        "content": "7661071f"
+      },
+      {
+        "content": "f4f34a3a"
+      },
+      {
+        "content": "8717b14a"
+      },
+      {
+        "content": "925b3f96"
+      }
+    ],
+    "__props": "836913c3"
+  },
+  "/Humanoid-AI-Textbook/blog/archive-c7a": {
+    "__comp": "9e4087bc",
+    "__context": {
+      "plugin": "36994c47"
+    },
+    "__props": "ab42861b"
+  },
+  "/Humanoid-AI-Textbook/blog/authors-75a": {
+    "__comp": "621db11d",
+    "__context": {
+      "data": {
+        "blogMetadata": "acecf23e"
+      },
+      "plugin": "36994c47"
+    },
+    "sidebar": "814f3328",
+    "__props": "e4c2668d"
+  },
+  "/Humanoid-AI-Textbook/blog/authors/all-sebastien-lorber-articles-852": {
+    "__comp": "33fc5bb8",
+    "__context": {
+      "data": {
+        "blogMetadata": "acecf23e"
+      },
+      "plugin": "36994c47"
+    },
+    "items": [
+      {
+        "content": "7661071f"
+      },
+      {
+        "content": "f4f34a3a"
+      },
+      {
+        "content": "925b3f96"
+      }
+    ],
+    "sidebar": "814f3328",
+    "__props": "b940ce90"
+  },
+  "/Humanoid-AI-Textbook/blog/authors/yangshun-de0": {
+    "__comp": "33fc5bb8",
+    "__context": {
+      "data": {
+        "blogMetadata": "acecf23e"
+      },
+      "plugin": "36994c47"
+    },
+    "items": [
+      {
+        "content": "7661071f"
+      },
+      {
+        "content": "8717b14a"
+      },
+      {
+        "content": "925b3f96"
+      }
+    ],
+    "sidebar": "814f3328",
+    "__props": "35914904"
+  },
+  "/Humanoid-AI-Textbook/blog/first-blog-post-577": {
+    "__comp": "ccc49370",
+    "__context": {
+      "data": {
+        "blogMetadata": "acecf23e"
+      },
+      "plugin": "36994c47"
+    },
+    "sidebar": "814f3328",
+    "content": "e273c56f"
+  },
+  "/Humanoid-AI-Textbook/blog/long-blog-post-cf2": {
+    "__comp": "ccc49370",
+    "__context": {
+      "data": {
+        "blogMetadata": "acecf23e"
+      },
+      "plugin": "36994c47"
+    },
+    "sidebar": "814f3328",
+    "content": "73664a40"
+  },
+  "/Humanoid-AI-Textbook/blog/mdx-blog-post-be8": {
+    "__comp": "ccc49370",
+    "__context": {
+      "data": {
+        "blogMetadata": "acecf23e"
+      },
+      "plugin": "36994c47"
+    },
+    "sidebar": "814f3328",
+    "content": "59362658"
+  },
+  "/Humanoid-AI-Textbook/blog/tags-074": {
+    "__comp": "01a85c17",
+    "__context": {
+      "plugin": "36994c47"
+    },
+    "sidebar": "814f3328",
+    "__props": "4eedb796"
+  },
+  "/Humanoid-AI-Textbook/blog/tags/docusaurus-c27": {
+    "__comp": "6875c492",
+    "__context": {
+      "plugin": "36994c47"
+    },
+    "sidebar": "814f3328",
+    "items": [
+      {
+        "content": "7661071f"
+      },
+      {
+        "content": "f4f34a3a"
+      },
+      {
+        "content": "8717b14a"
+      },
+      {
+        "content": "925b3f96"
+      }
+    ],
+    "__props": "1365a7fa"
+  },
+  "/Humanoid-AI-Textbook/blog/tags/facebook-77d": {
+    "__comp": "6875c492",
+    "__context": {
+      "plugin": "36994c47"
+    },
+    "sidebar": "814f3328",
+    "items": [
+      {
+        "content": "7661071f"
+      }
+    ],
+    "__props": "a9122a1a"
+  },
+  "/Humanoid-AI-Textbook/blog/tags/hello-d42": {
+    "__comp": "6875c492",
+    "__context": {
+      "plugin": "36994c47"
+    },
+    "sidebar": "814f3328",
+    "items": [
+      {
+        "content": "7661071f"
+      },
+      {
+        "content": "8717b14a"
+      }
+    ],
+    "__props": "b83a9d29"
+  },
+  "/Humanoid-AI-Textbook/blog/tags/hola-4cc": {
+    "__comp": "6875c492",
+    "__context": {
+      "plugin": "36994c47"
+    },
+    "sidebar": "814f3328",
+    "items": [
+      {
+        "content": "925b3f96"
+      }
+    ],
+    "__props": "ceb8f1a8"
+  },
+  "/Humanoid-AI-Textbook/blog/welcome-7dc": {
+    "__comp": "ccc49370",
+    "__context": {
+      "data": {
+        "blogMetadata": "acecf23e"
+      },
+      "plugin": "36994c47"
+    },
+    "sidebar": "814f3328",
+    "content": "d9f32620"
+  },
+  "/Humanoid-AI-Textbook/markdown-page-d09": {
+    "__comp": "1f391b9e",
+    "__context": {
+      "plugin": "a7456010"
+    },
+    "content": "393be207"
+  },
+  "/Humanoid-AI-Textbook/docs-126": {
+    "__comp": "5e95c892",
+    "__context": {
+      "plugin": "aba21aa0"
+    }
+  },
+  "/Humanoid-AI-Textbook/docs-957": {
+    "__comp": "a7bd4aaa",
+    "__props": "3feb9afd"
+  },
+  "/Humanoid-AI-Textbook/docs-796": {
+    "__comp": "a94703ab"
+  },
+  "/Humanoid-AI-Textbook/docs/capstone-e3d": {
+    "__comp": "17896441",
+    "content": "5e207448"
+  },
+  "/Humanoid-AI-Textbook/docs/intro-d8b": {
+    "__comp": "17896441",
+    "content": "0e384e19"
+  },
+  "/Humanoid-AI-Textbook/docs/introduction-c3b": {
+    "__comp": "17896441",
+    "content": "a09c2993"
+  },
+  "/Humanoid-AI-Textbook/docs/nvidia-isaac-79c": {
+    "__comp": "17896441",
+    "content": "29c10eac"
+  },
+  "/Humanoid-AI-Textbook/docs/physical-ai-15c": {
+    "__comp": "17896441",
+    "content": "55fa28f9"
+  },
+  "/Humanoid-AI-Textbook/docs/ros2-basics-5e4": {
+    "__comp": "17896441",
+    "content": "3eead18e"
+  },
+  "/Humanoid-AI-Textbook/docs/simulation-44a": {
+    "__comp": "17896441",
+    "content": "2fea2b21"
+  },
+  "/Humanoid-AI-Textbook/docs/tutorial-basics/congratulations-583": {
+    "__comp": "17896441",
+    "content": "822bd8ab"
+  },
+  "/Humanoid-AI-Textbook/docs/tutorial-basics/create-a-blog-post-36f": {
+    "__comp": "17896441",
+    "content": "533a09ca"
+  },
+  "/Humanoid-AI-Textbook/docs/tutorial-basics/create-a-document-c12": {
+    "__comp": "17896441",
+    "content": "1e4232ab"
+  },
+  "/Humanoid-AI-Textbook/docs/tutorial-basics/create-a-page-e74": {
+    "__comp": "17896441",
+    "content": "5c868d36"
+  },
+  "/Humanoid-AI-Textbook/docs/tutorial-basics/deploy-your-site-612": {
+    "__comp": "17896441",
+    "content": "f55d3e7a"
+  },
+  "/Humanoid-AI-Textbook/docs/tutorial-basics/markdown-features-b4c": {
+    "__comp": "17896441",
+    "content": "18c41134"
+  },
+  "/Humanoid-AI-Textbook/docs/tutorial-extras/manage-docs-versions-336": {
+    "__comp": "17896441",
+    "content": "dff1c289"
+  },
+  "/Humanoid-AI-Textbook/docs/tutorial-extras/translate-your-site-a81": {
+    "__comp": "17896441",
+    "content": "e44a2883"
+  },
+  "/Humanoid-AI-Textbook/docs/whisper-vla-2b7": {
+    "__comp": "17896441",
+    "content": "8c363fb3"
+  },
+  "/Humanoid-AI-Textbook/-73e": {
+    "__comp": "c4f5d8e4",
+    "__context": {
+      "plugin": "a7456010"
+    },
+    "config": "5e9f5e1a"
+  }
+}

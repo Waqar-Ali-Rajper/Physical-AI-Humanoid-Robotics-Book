@@ -1,0 +1,783 @@
+{
+  "entrypoints": [
+    "main"
+  ],
+  "origins": {
+    "2237": [
+      2237
+    ],
+    "3269": [
+      867,
+      1869,
+      3249,
+      4212,
+      4813,
+      5159,
+      7643,
+      3269
+    ],
+    "5159": [
+      867,
+      1869,
+      3249,
+      3269,
+      4813,
+      6061,
+      7643,
+      8401,
+      5159
+    ],
+    "17896441": [
+      1869,
+      5159,
+      8401
+    ],
+    "35914904": [
+      3868
+    ],
+    "59362658": [
+      9325
+    ],
+    "main": [
+      1869,
+      5354,
+      8792
+    ],
+    "runtime~main": [
+      1869,
+      8792,
+      5354
+    ],
+    "01a85c17": [
+      1869,
+      8209
+    ],
+    "0e384e19": [
+      3976
+    ],
+    "1365a7fa": [
+      1163
+    ],
+    "18c41134": [
+      9262
+    ],
+    "1e4232ab": [
+      1953
+    ],
+    "1f391b9e": [
+      1869,
+      5159,
+      6061
+    ],
+    "29c10eac": [
+      3005
+    ],
+    "2fea2b21": [
+      406
+    ],
+    "33fc5bb8": [
+      1869,
+      3269,
+      5159,
+      867
+    ],
+    "36994c47": [
+      9858
+    ],
+    "393be207": [
+      4134
+    ],
+    "3eead18e": [
+      1137
+    ],
+    "3feb9afd": [
+      6949
+    ],
+    "4eedb796": [
+      5361
+    ],
+    "533a09ca": [
+      3098
+    ],
+    "55fa28f9": [
+      1767
+    ],
+    "5c868d36": [
+      1974
+    ],
+    "5e207448": [
+      5646
+    ],
+    "5e95c892": [
+      9647
+    ],
+    "621db11d": [
+      1869,
+      3269,
+      4212
+    ],
+    "6875c492": [
+      1869,
+      3269,
+      5159,
+      4813
+    ],
+    "73664a40": [
+      1972
+    ],
+    "7661071f": [
+      8737
+    ],
+    "814f3328": [
+      7472
+    ],
+    "822bd8ab": [
+      2748
+    ],
+    "836913c3": [
+      6257
+    ],
+    "8717b14a": [
+      3694
+    ],
+    "8c363fb3": [
+      4877
+    ],
+    "925b3f96": [
+      8609
+    ],
+    "9e4087bc": [
+      2711
+    ],
+    "a09c2993": [
+      5899
+    ],
+    "a6aa9e1f": [
+      1869,
+      3269,
+      5159,
+      7643
+    ],
+    "a7456010": [
+      1235
+    ],
+    "a7bd4aaa": [
+      7098
+    ],
+    "a9122a1a": [
+      6765
+    ],
+    "a94703ab": [
+      1869,
+      9048
+    ],
+    "ab42861b": [
+      355
+    ],
+    "aba21aa0": [
+      5742
+    ],
+    "acecf23e": [
+      1903
+    ],
+    "b83a9d29": [
+      4969
+    ],
+    "b940ce90": [
+      7823
+    ],
+    "c4f5d8e4": [
+      1869,
+      2634
+    ],
+    "ccc49370": [
+      1869,
+      3269,
+      5159,
+      3249
+    ],
+    "ceb8f1a8": [
+      2405
+    ],
+    "d9f32620": [
+      5557
+    ],
+    "dff1c289": [
+      1724
+    ],
+    "e273c56f": [
+      9328
+    ],
+    "e44a2883": [
+      4736
+    ],
+    "e4c2668d": [
+      6475
+    ],
+    "f4f34a3a": [
+      3637
+    ],
+    "f55d3e7a": [
+      8863
+    ],
+    "styles": [
+      867,
+      2634,
+      3249,
+      3269,
+      4212,
+      4813,
+      5159,
+      5354,
+      6061,
+      7643,
+      8209,
+      8401,
+      8792,
+      9048,
+      1869
+    ]
+  },
+  "assets": {
+    "355": {
+      "js": [
+        {
+          "file": "assets/js/ab42861b.7345d130.js",
+          "hash": "872163c567d3e62a",
+          "publicPath": "/Humanoid-AI-Textbook/assets/js/ab42861b.7345d130.js"
+        }
+      ]
+    },
+    "406": {
+      "js": [
+        {
+          "file": "assets/js/2fea2b21.c19f7ef8.js",
+          "hash": "f37879a3abbdab05",
+          "publicPath": "/Humanoid-AI-Textbook/assets/js/2fea2b21.c19f7ef8.js"
+        }
+      ]
+    },
+    "867": {
+      "js": [
+        {
+          "file": "assets/js/33fc5bb8.24f38cc8.js",
+          "hash": "a4107da2453ffde2",
+          "publicPath": "/Humanoid-AI-Textbook/assets/js/33fc5bb8.24f38cc8.js"
+        }
+      ]
+    },
+    "1137": {
+      "js": [
+        {
+          "file": "assets/js/3eead18e.41b4b005.js",
+          "hash": "66a0aff1ce14e233",
+          "publicPath": "/Humanoid-AI-Textbook/assets/js/3eead18e.41b4b005.js"
+        }
+      ]
+    },
+    "1163": {
+      "js": [
+        {
+          "file": "assets/js/1365a7fa.483f1b19.js",
+          "hash": "525b56159c6154a0",
+          "publicPath": "/Humanoid-AI-Textbook/assets/js/1365a7fa.483f1b19.js"
+        }
+      ]
+    },
+    "1235": {
+      "js": [
+        {
+          "file": "assets/js/a7456010.c85b38c1.js",
+          "hash": "5be3d68e643030b2",
+          "publicPath": "/Humanoid-AI-Textbook/assets/js/a7456010.c85b38c1.js"
+        }
+      ]
+    },
+    "1724": {
+      "js": [
+        {
+          "file": "assets/js/dff1c289.8a0e9f2b.js",
+          "hash": "280651f8963081c2",
+          "publicPath": "/Humanoid-AI-Textbook/assets/js/dff1c289.8a0e9f2b.js"
+        }
+      ]
+    },
+    "1767": {
+      "js": [
+        {
+          "file": "assets/js/55fa28f9.309e8698.js",
+          "hash": "47773f97b755934b",
+          "publicPath": "/Humanoid-AI-Textbook/assets/js/55fa28f9.309e8698.js"
+        }
+      ]
+    },
+    "1869": {
+      "css": [
+        {
+          "file": "assets/css/styles.f73ada28.css",
+          "hash": "a3aea0fd06ed54a8",
+          "publicPath": "/Humanoid-AI-Textbook/assets/css/styles.f73ada28.css"
+        }
+      ]
+    },
+    "1903": {
+      "js": [
+        {
+          "file": "assets/js/acecf23e.be6410ca.js",
+          "hash": "9a97887ee2e8ea2f",
+          "publicPath": "/Humanoid-AI-Textbook/assets/js/acecf23e.be6410ca.js"
+        }
+      ]
+    },
+    "1953": {
+      "js": [
+        {
+          "file": "assets/js/1e4232ab.53653581.js",
+          "hash": "f575725d7fb8efe8",
+          "publicPath": "/Humanoid-AI-Textbook/assets/js/1e4232ab.53653581.js"
+        }
+      ]
+    },
+    "1972": {
+      "js": [
+        {
+          "file": "assets/js/73664a40.6ff4e17f.js",
+          "hash": "39c671df35417ad1",
+          "publicPath": "/Humanoid-AI-Textbook/assets/js/73664a40.6ff4e17f.js"
+        }
+      ]
+    },
+    "1974": {
+      "js": [
+        {
+          "file": "assets/js/5c868d36.d362a4db.js",
+          "hash": "4c6bb2a85a14b7cd",
+          "publicPath": "/Humanoid-AI-Textbook/assets/js/5c868d36.d362a4db.js"
+        }
+      ]
+    },
+    "2237": {
+      "js": [
+        {
+          "file": "assets/js/2237.3d662c53.js",
+          "hash": "b2abc0608e4ee7cb",
+          "publicPath": "/Humanoid-AI-Textbook/assets/js/2237.3d662c53.js"
+        }
+      ]
+    },
+    "2405": {
+      "js": [
+        {
+          "file": "assets/js/ceb8f1a8.11095916.js",
+          "hash": "e863eb4053dc9f77",
+          "publicPath": "/Humanoid-AI-Textbook/assets/js/ceb8f1a8.11095916.js"
+        }
+      ]
+    },
+    "2634": {
+      "js": [
+        {
+          "file": "assets/js/c4f5d8e4.e1f39786.js",
+          "hash": "0eb91c32361c43ae",
+          "publicPath": "/Humanoid-AI-Textbook/assets/js/c4f5d8e4.e1f39786.js"
+        }
+      ]
+    },
+    "2711": {
+      "js": [
+        {
+          "file": "assets/js/9e4087bc.b56ce699.js",
+          "hash": "f947b5089c284f0d",
+          "publicPath": "/Humanoid-AI-Textbook/assets/js/9e4087bc.b56ce699.js"
+        }
+      ]
+    },
+    "2748": {
+      "js": [
+        {
+          "file": "assets/js/822bd8ab.1e3ab896.js",
+          "hash": "b7378dd12f50140b",
+          "publicPath": "/Humanoid-AI-Textbook/assets/js/822bd8ab.1e3ab896.js"
+        }
+      ]
+    },
+    "3005": {
+      "js": [
+        {
+          "file": "assets/js/29c10eac.49f1f01c.js",
+          "hash": "46292ae0b446f1f6",
+          "publicPath": "/Humanoid-AI-Textbook/assets/js/29c10eac.49f1f01c.js"
+        }
+      ]
+    },
+    "3098": {
+      "js": [
+        {
+          "file": "assets/js/533a09ca.93421cc2.js",
+          "hash": "355ac6617f61bf00",
+          "publicPath": "/Humanoid-AI-Textbook/assets/js/533a09ca.93421cc2.js"
+        }
+      ]
+    },
+    "3249": {
+      "js": [
+        {
+          "file": "assets/js/ccc49370.2d2afb21.js",
+          "hash": "8d1b8693ded078ba",
+          "publicPath": "/Humanoid-AI-Textbook/assets/js/ccc49370.2d2afb21.js"
+        }
+      ]
+    },
+    "3269": {
+      "js": [
+        {
+          "file": "assets/js/3269.04eb6be7.js",
+          "hash": "3caea6623dc990dd",
+          "publicPath": "/Humanoid-AI-Textbook/assets/js/3269.04eb6be7.js"
+        }
+      ]
+    },
+    "3637": {
+      "js": [
+        {
+          "file": "assets/js/f4f34a3a.4077fc5e.js",
+          "hash": "3fa63b0aa07ae1f4",
+          "publicPath": "/Humanoid-AI-Textbook/assets/js/f4f34a3a.4077fc5e.js"
+        }
+      ]
+    },
+    "3694": {
+      "js": [
+        {
+          "file": "assets/js/8717b14a.9615e478.js",
+          "hash": "5fd1d2411502bd9a",
+          "publicPath": "/Humanoid-AI-Textbook/assets/js/8717b14a.9615e478.js"
+        }
+      ]
+    },
+    "3868": {
+      "js": [
+        {
+          "file": "assets/js/35914904.366c2479.js",
+          "hash": "8d9ba16607683de4",
+          "publicPath": "/Humanoid-AI-Textbook/assets/js/35914904.366c2479.js"
+        }
+      ]
+    },
+    "3976": {
+      "js": [
+        {
+          "file": "assets/js/0e384e19.5598ae33.js",
+          "hash": "829648ebf44a1d15",
+          "publicPath": "/Humanoid-AI-Textbook/assets/js/0e384e19.5598ae33.js"
+        }
+      ]
+    },
+    "4134": {
+      "js": [
+        {
+          "file": "assets/js/393be207.ea277852.js",
+          "hash": "a226e33559ab6aac",
+          "publicPath": "/Humanoid-AI-Textbook/assets/js/393be207.ea277852.js"
+        }
+      ]
+    },
+    "4212": {
+      "js": [
+        {
+          "file": "assets/js/621db11d.185e26e1.js",
+          "hash": "4324d8c9e7e7454c",
+          "publicPath": "/Humanoid-AI-Textbook/assets/js/621db11d.185e26e1.js"
+        }
+      ]
+    },
+    "4736": {
+      "js": [
+        {
+          "file": "assets/js/e44a2883.0615de78.js",
+          "hash": "ad870b98892fbe09",
+          "publicPath": "/Humanoid-AI-Textbook/assets/js/e44a2883.0615de78.js"
+        }
+      ]
+    },
+    "4813": {
+      "js": [
+        {
+          "file": "assets/js/6875c492.4b24e8f0.js",
+          "hash": "5c23c56fb16283b2",
+          "publicPath": "/Humanoid-AI-Textbook/assets/js/6875c492.4b24e8f0.js"
+        }
+      ]
+    },
+    "4877": {
+      "js": [
+        {
+          "file": "assets/js/8c363fb3.41dd98d1.js",
+          "hash": "012846e328809f83",
+          "publicPath": "/Humanoid-AI-Textbook/assets/js/8c363fb3.41dd98d1.js"
+        }
+      ]
+    },
+    "4969": {
+      "js": [
+        {
+          "file": "assets/js/b83a9d29.0ec12160.js",
+          "hash": "0ae2dde49ea80f5d",
+          "publicPath": "/Humanoid-AI-Textbook/assets/js/b83a9d29.0ec12160.js"
+        }
+      ]
+    },
+    "5159": {
+      "js": [
+        {
+          "file": "assets/js/5159.71740e95.js",
+          "hash": "1f034f9283ddc93c",
+          "publicPath": "/Humanoid-AI-Textbook/assets/js/5159.71740e95.js"
+        }
+      ]
+    },
+    "5354": {
+      "js": [
+        {
+          "file": "assets/js/runtime~main.19f65c53.js",
+          "hash": "4d81c204427aba77",
+          "publicPath": "/Humanoid-AI-Textbook/assets/js/runtime~main.19f65c53.js"
+        }
+      ]
+    },
+    "5361": {
+      "js": [
+        {
+          "file": "assets/js/4eedb796.a63fedb8.js",
+          "hash": "caf826afcb054d5d",
+          "publicPath": "/Humanoid-AI-Textbook/assets/js/4eedb796.a63fedb8.js"
+        }
+      ]
+    },
+    "5557": {
+      "js": [
+        {
+          "file": "assets/js/d9f32620.953acf38.js",
+          "hash": "7c2e0c44ccb3f0b6",
+          "publicPath": "/Humanoid-AI-Textbook/assets/js/d9f32620.953acf38.js"
+        }
+      ]
+    },
+    "5646": {
+      "js": [
+        {
+          "file": "assets/js/5e207448.78827f3b.js",
+          "hash": "c0a850113e2d10eb",
+          "publicPath": "/Humanoid-AI-Textbook/assets/js/5e207448.78827f3b.js"
+        }
+      ]
+    },
+    "5742": {
+      "js": [
+        {
+          "file": "assets/js/aba21aa0.94d9c5f4.js",
+          "hash": "e2bc7a60cd3885b8",
+          "publicPath": "/Humanoid-AI-Textbook/assets/js/aba21aa0.94d9c5f4.js"
+        }
+      ]
+    },
+    "5899": {
+      "js": [
+        {
+          "file": "assets/js/a09c2993.d312b993.js",
+          "hash": "ae0ff3af3db6ebf9",
+          "publicPath": "/Humanoid-AI-Textbook/assets/js/a09c2993.d312b993.js"
+        }
+      ]
+    },
+    "6061": {
+      "js": [
+        {
+          "file": "assets/js/1f391b9e.ad85f799.js",
+          "hash": "d38d3bbcf111758a",
+          "publicPath": "/Humanoid-AI-Textbook/assets/js/1f391b9e.ad85f799.js"
+        }
+      ]
+    },
+    "6257": {
+      "js": [
+        {
+          "file": "assets/js/836913c3.20f8ea86.js",
+          "hash": "9ad84375c04e4203",
+          "publicPath": "/Humanoid-AI-Textbook/assets/js/836913c3.20f8ea86.js"
+        }
+      ]
+    },
+    "6475": {
+      "js": [
+        {
+          "file": "assets/js/e4c2668d.75c0545d.js",
+          "hash": "7ed6f9980da90fb4",
+          "publicPath": "/Humanoid-AI-Textbook/assets/js/e4c2668d.75c0545d.js"
+        }
+      ]
+    },
+    "6765": {
+      "js": [
+        {
+          "file": "assets/js/a9122a1a.c53c5c46.js",
+          "hash": "e368d135b0cb8095",
+          "publicPath": "/Humanoid-AI-Textbook/assets/js/a9122a1a.c53c5c46.js"
+        }
+      ]
+    },
+    "6949": {
+      "js": [
+        {
+          "file": "assets/js/3feb9afd.9502677b.js",
+          "hash": "64ee278f2e1fc41d",
+          "publicPath": "/Humanoid-AI-Textbook/assets/js/3feb9afd.9502677b.js"
+        }
+      ]
+    },
+    "7098": {
+      "js": [
+        {
+          "file": "assets/js/a7bd4aaa.f6752ff6.js",
+          "hash": "45d075aca70a0926",
+          "publicPath": "/Humanoid-AI-Textbook/assets/js/a7bd4aaa.f6752ff6.js"
+        }
+      ]
+    },
+    "7472": {
+      "js": [
+        {
+          "file": "assets/js/814f3328.54453eae.js",
+          "hash": "64e80a11bd98921c",
+          "publicPath": "/Humanoid-AI-Textbook/assets/js/814f3328.54453eae.js"
+        }
+      ]
+    },
+    "7643": {
+      "js": [
+        {
+          "file": "assets/js/a6aa9e1f.bc37d711.js",
+          "hash": "050b563d69d5265d",
+          "publicPath": "/Humanoid-AI-Textbook/assets/js/a6aa9e1f.bc37d711.js"
+        }
+      ]
+    },
+    "7823": {
+      "js": [
+        {
+          "file": "assets/js/b940ce90.406097da.js",
+          "hash": "a59b18bdae94f0f7",
+          "publicPath": "/Humanoid-AI-Textbook/assets/js/b940ce90.406097da.js"
+        }
+      ]
+    },
+    "8209": {
+      "js": [
+        {
+          "file": "assets/js/01a85c17.72f0bd7e.js",
+          "hash": "37d82b4f2e366fa9",
+          "publicPath": "/Humanoid-AI-Textbook/assets/js/01a85c17.72f0bd7e.js"
+        }
+      ]
+    },
+    "8401": {
+      "js": [
+        {
+          "file": "assets/js/17896441.020a8295.js",
+          "hash": "c88e75246cff363c",
+          "publicPath": "/Humanoid-AI-Textbook/assets/js/17896441.020a8295.js"
+        }
+      ]
+    },
+    "8609": {
+      "js": [
+        {
+          "file": "assets/js/925b3f96.af4826ca.js",
+          "hash": "d25db2dbb6170aef",
+          "publicPath": "/Humanoid-AI-Textbook/assets/js/925b3f96.af4826ca.js"
+        }
+      ]
+    },
+    "8737": {
+      "js": [
+        {
+          "file": "assets/js/7661071f.1cd2b421.js",
+          "hash": "a10a862c974533c4",
+          "publicPath": "/Humanoid-AI-Textbook/assets/js/7661071f.1cd2b421.js"
+        }
+      ]
+    },
+    "8792": {
+      "js": [
+        {
+          "file": "assets/js/main.0239cde0.js",
+          "hash": "bab2481f2c1350c7",
+          "publicPath": "/Humanoid-AI-Textbook/assets/js/main.0239cde0.js"
+        }
+      ]
+    },
+    "8863": {
+      "js": [
+        {
+          "file": "assets/js/f55d3e7a.0aaefe0f.js",
+          "hash": "c047bdcc469c1091",
+          "publicPath": "/Humanoid-AI-Textbook/assets/js/f55d3e7a.0aaefe0f.js"
+        }
+      ]
+    },
+    "9048": {
+      "js": [
+        {
+          "file": "assets/js/a94703ab.1dcc54d7.js",
+          "hash": "7a092c946057a4a6",
+          "publicPath": "/Humanoid-AI-Textbook/assets/js/a94703ab.1dcc54d7.js"
+        }
+      ]
+    },
+    "9262": {
+      "js": [
+        {
+          "file": "assets/js/18c41134.9c628115.js",
+          "hash": "2d1466605da9d4db",
+          "publicPath": "/Humanoid-AI-Textbook/assets/js/18c41134.9c628115.js"
+        }
+      ]
+    },
+    "9325": {
+      "js": [
+        {
+          "file": "assets/js/59362658.04ee8dde.js",
+          "hash": "261aa71a7f3fd9df",
+          "publicPath": "/Humanoid-AI-Textbook/assets/js/59362658.04ee8dde.js"
+        }
+      ]
+    },
+    "9328": {
+      "js": [
+        {
+          "file": "assets/js/e273c56f.8348759c.js",
+          "hash": "e5186956a7871bc6",
+          "publicPath": "/Humanoid-AI-Textbook/assets/js/e273c56f.8348759c.js"
+        }
+      ]
+    },
+    "9647": {
+      "js": [
+        {
+          "file": "assets/js/5e95c892.90220227.js",
+          "hash": "914e3919600863dc",
+          "publicPath": "/Humanoid-AI-Textbook/assets/js/5e95c892.90220227.js"
+        }
+      ]
+    },
+    "9858": {
+      "js": [
+        {
+          "file": "assets/js/36994c47.c1c6dae7.js",
+          "hash": "2c02271ca71f70c1",
+          "publicPath": "/Humanoid-AI-Textbook/assets/js/36994c47.c1c6dae7.js"
+        }
+      ]
+    }
+  }
+}
